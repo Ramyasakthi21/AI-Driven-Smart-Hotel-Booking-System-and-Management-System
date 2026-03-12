@@ -1,0 +1,258 @@
+/* RoomManagement.css */
+/* Styles inherited from Admin.css (Global Design System) */
+
+/* Room Status Badges */
+.status-available {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+.status-booked {
+  background-color: #e3f2fd;
+  color: #1565c0;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+.status-maintenance {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+/* Ensure action buttons align well */
+.room-actions {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+/* Image preview in modal */
+.image-upload {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.image-preview {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: var(--border-radius-btn);
+  border: 1px solid var(--color-border);
+}
+
+/* Luxury Modal Grid */
+.room-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  text-align: left;
+}
+
+.room-details-grid h3 {
+  grid-column: 1 / -1;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 4px;
+}
+
+.room-details-grid p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.room-details-grid p.full-width {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+}
+
+.image-upload {
+  grid-column: 1 / -1;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  margin-top: 16px;
+  gap: 8px;
+}
+
+.image-preview {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
+.image-upload strong {
+  display: block;
+  font-size: 14px;
+  color: var(--color-primary);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .room-actions {
+    flex-direction: column;
+  }
+
+  .room-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Added Form & Modal Styles for "Neat" Look --- */
+
+.room-management-container .modal-content {
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border: none;
+  overflow: hidden;
+  padding: 0;
+  max-height: 70vh;
+  /* Aggressively reduced to ensure visibility on small screens */
+  margin: auto;
+  /* Fallback for centering */
+  display: flex;
+  flex-direction: column;
+}
+
+.room-management-container .modal-header {
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.room-management-container .modal-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.room-management-container .modal-body {
+  padding: 20px 24px;
+  background-color: #f8fafc;
+  overflow-y: auto;
+  /* Enable scroll */
+  flex: 1;
+  /* occupy remaining space */
+  min-height: 0;
+  /* Critical for flex child scrolling */
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 16px;
+  /* Reduced margin */
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  /* Reduced gap */
+}
+
+.form-group.half-width {
+  width: 50%;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  /* Reduced margin */
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  /* Compact padding */
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #2d3748;
+  background-color: #fff;
+  transition: all 0.2s;
+}
+
+.form-textarea {
+  min-height: 60px;
+  /* Reduced height */
+  resize: vertical;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+/* Modal Actions */
+.room-management-container .modal-actions {
+  padding: 16px 24px;
+  /* Reduced padding */
+  background-color: #fff;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+  /* Footer doesn't shrink */
+}
+
+.cancel-btn {
+  background-color: #edf2f7;
+  color: #4a5568;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn:hover {
+  background-color: #e2e8f0;
+}
+
+.save-btn {
+  background-color: #b8860b;
+  color: white;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(184, 134, 11, 0.2);
+  transition: background-color 0.2s;
+}
+
+.save-btn:hover {
+  background-color: #9a7109;
+}

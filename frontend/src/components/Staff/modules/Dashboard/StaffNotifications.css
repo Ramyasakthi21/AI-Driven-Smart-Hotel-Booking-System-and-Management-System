@@ -1,0 +1,125 @@
+.notifications-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--card-background);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.notifications-header {
+    padding: var(--spacing-4) var(--spacing-6);
+    border-bottom: 1px solid var(--border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(201, 164, 92, 0.05);
+    /* Very light gold tint */
+}
+
+
+.notifications-header h3 {
+    margin: 0;
+    font-size: var(--font-size-lg);
+    color: var(--text-primary);
+}
+
+.btn-text {
+    background: none;
+    border: none;
+    color: var(--gold-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    padding: var(--spacing-2);
+}
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-item {
+    padding: var(--spacing-6);
+    display: flex;
+    gap: var(--spacing-4);
+    position: relative;
+    border-bottom: 1px solid var(--border-light);
+    transition: var(--transition-medium);
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+}
+
+.notification-item:hover {
+    background: rgba(0, 0, 0, 0.01);
+}
+
+.notification-item.unread {
+    background: rgba(var(--gold-primary-rgb), 0.05);
+}
+
+.notif-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-xl);
+    flex-shrink: 0;
+}
+
+.notif-icon.info {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.notif-icon.warning {
+    background: rgba(245, 158, 11, 0.1);
+}
+
+.notif-icon.success {
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.notif-content {
+    flex: 1;
+}
+
+.notif-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-1);
+}
+
+.notif-top h4 {
+    margin: 0;
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+}
+
+.notif-time {
+    font-size: var(--font-size-xs);
+    color: var(--text-tertiary);
+}
+
+.notif-content p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.unread-dot {
+    position: absolute;
+    top: 50%;
+    right: var(--spacing-6);
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: var(--gold-primary);
+    border-radius: 50%;
+}

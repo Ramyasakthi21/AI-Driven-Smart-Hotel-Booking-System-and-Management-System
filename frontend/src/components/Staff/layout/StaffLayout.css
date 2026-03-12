@@ -1,0 +1,87 @@
+/* Staff Layout Specific Styles */
+.staff-layout {
+    display: flex;
+}
+
+/* Attendance Module Styles */
+.attendance-card {
+    background: var(--card-background);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-6);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--spacing-6);
+}
+
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-4);
+}
+
+.attendance-status {
+    padding: var(--spacing-1) var(--spacing-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+}
+
+.status-in {
+    background: rgba(72, 187, 120, 0.1);
+    color: var(--status-success);
+}
+
+.status-out {
+    background: rgba(245, 101, 101, 0.1);
+    color: var(--status-error);
+}
+
+.attendance-controls {
+    display: flex;
+    gap: var(--spacing-4);
+}
+
+.btn-clock {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-3) var(--spacing-6);
+    border-radius: var(--radius-md);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: var(--transition-medium);
+}
+
+.btn-clock-in {
+    background: var(--status-success);
+    color: white;
+    border: none;
+}
+
+.btn-clock-out {
+    background: var(--status-error);
+    color: white;
+    border: none;
+}
+
+.btn-clock:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* Compact Button Utilities */
+.compact-btn {
+    padding: 6px 12px !important;
+    font-size: 11px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    height: auto !important;
+    width: fit-content !important;
+}
+
+.btn-icon {
+    font-size: 14px;
+    font-weight: bold;
+}

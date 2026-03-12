@@ -1,0 +1,253 @@
+.kitchen-orders-container {
+    padding: 24px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.orders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.order-card {
+    background: #ffffff;
+    border: 1px solid rgba(58, 42, 26, 0.08);
+    /* Sophisticated subtle border */
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(58, 42, 26, 0.04);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    display: flex;
+    flex-direction: column;
+    min-height: 380px;
+}
+
+.order-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(58, 42, 26, 0.1);
+    border-color: rgba(201, 164, 92, 0.4);
+}
+
+.order-header {
+    background: #2d1e12;
+    /* Darker, richer brown */
+    padding: 20px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #c9a45c;
+}
+
+.order-id {
+    color: #c9a45c;
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: 1.5px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.room-badge {
+    background: rgba(201, 164, 92, 0.1);
+    color: #c9a45c;
+    padding: 6px 16px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border: 1px solid rgba(201, 164, 92, 0.2);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.order-body {
+    padding: 32px 28px;
+    flex-grow: 1;
+    background: #fffcf8;
+    /* Very light ivory */
+}
+
+.order-items-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px dashed rgba(201, 164, 92, 0.15);
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.item-name {
+    color: #3a2a1a;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    font-size: 1.05rem;
+}
+
+.item-qty {
+    background: rgba(201, 164, 92, 0.08);
+    color: #c9a45c;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-right: 16px;
+    border: 1px solid rgba(201, 164, 92, 0.15);
+}
+
+.item-notes {
+    font-size: 0.9rem;
+    color: #8b7355;
+    background: rgba(201, 164, 92, 0.05);
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-top: 16px;
+    border-left: 3px solid #c9a45c;
+    line-height: 1.5;
+}
+
+.order-footer {
+    padding: 24px 28px;
+    background: #ffffff;
+    border-top: 1px solid rgba(58, 42, 26, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-time {
+    font-size: 0.9rem;
+    color: #8c8c8c;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.status-btn {
+    flex: 1;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.btn-prepare {
+    background: #3a2a1a;
+    color: #c9a45c;
+    border: 1px solid #3a2a1a;
+}
+
+.btn-prepare:hover {
+    background: #2d1e12;
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(45, 30, 18, 0.2);
+}
+
+.btn-ready {
+    background: #c9a45c;
+    color: #ffffff;
+}
+
+.btn-ready:hover {
+    background: #b69250;
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(201, 164, 92, 0.3);
+}
+
+.btn-complete {
+    background: #16a34a;
+    color: #ffffff;
+}
+
+.btn-complete:hover {
+    background: #15803d;
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(22, 163, 74, 0.2);
+}
+
+.status-tag {
+    padding: 6px 16px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+/* Specific Status Tag Colors - Applied to tag only, not the card */
+.tag-pending {
+    background: #fff1f2;
+    color: #e11d48;
+    border: 1px solid rgba(225, 29, 72, 0.1);
+}
+
+.tag-preparing {
+    background: #fffbeb;
+    color: #d97706;
+    border: 1px solid rgba(217, 119, 6, 0.1);
+}
+
+.tag-ready {
+    background: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid rgba(22, 163, 74, 0.1);
+}
+
+.tag-delivered {
+    background: #f8fafc;
+    color: #334155;
+    border: 1px solid rgba(51, 65, 85, 0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.empty-state {
+    text-align: center;
+    padding: 80px 24px;
+    color: #a8a8a8;
+}
+
+.empty-icon {
+    margin-bottom: 24px;
+    opacity: 0.2;
+}

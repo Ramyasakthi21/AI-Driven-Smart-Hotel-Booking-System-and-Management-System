@@ -1,0 +1,16 @@
+
+*** CRITICAL UPDATE ***
+
+I have fixed the "backend not running" issue!
+The problem was a syntax error in `backend/app/admin/rooms.py` (duplicate arguments).
+
+PLEASE RESTART THE BACKEND SERVER NOW:
+1. Stop the current process (Ctrl+C)
+2. Run `python run.py` again.
+
+Then log in with:
+*   Email: `admin@hotel.com`
+*   Password: `admin123`
+
+The "backend not running" error should be gone.
+*** END CRITICAL UPDATE ***

@@ -1,0 +1,112 @@
+/* BookingManagement.css */
+/* Styles inherited from Admin.css (Global Design System) */
+
+/* Booking Status Badges */
+.status-confirmed,
+.status-checked-in {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+.status-pending {
+  background-color: #fff8e1;
+  color: #f57f17;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+.status-cancelled {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+.status-checked-out {
+  background-color: #f5f5f5;
+  color: #616161;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  display: inline-block;
+}
+
+/* Ensure action buttons align well */
+.booking-table {
+  min-width: 1000px;
+  /* Ensure all columns have space */
+}
+
+.booking-actions {
+  display: flex;
+  gap: var(--space-xs);
+  align-items: center;
+}
+
+.update-status-btn {
+  background-color: #fdf8ee !important;
+  color: #c9a45c !important;
+  border: 1px solid rgba(201, 164, 92, 0.3) !important;
+  padding: 4px 8px !important;
+  font-size: 12px !important;
+  border-radius: 6px !important;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 32px;
+  outline: none;
+}
+
+.update-status-btn:hover {
+  background-color: #f8f2e0 !important;
+  border-color: #c9a45c !important;
+}
+
+/* Luxury Modal Grid */
+.booking-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  text-align: left;
+}
+
+.details-section h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: var(--color-primary);
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 6px;
+}
+
+.details-section p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: var(--color-text-body);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .booking-actions {
+    flex-direction: column;
+  }
+
+  .booking-details-grid {
+    grid-template-columns: 1fr;
+  }
+}

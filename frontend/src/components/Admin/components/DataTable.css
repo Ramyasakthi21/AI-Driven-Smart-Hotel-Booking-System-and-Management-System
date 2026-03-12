@@ -1,0 +1,131 @@
+.datatable-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eaeaea;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.datatable-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 2px solid #2c3e50;
+  background: linear-gradient(to right, #2c3e50, #1a2a6c);
+  color: #d4af37;
+}
+
+.datatable-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.datatable-search {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.datatable-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.datatable-table th {
+  background: linear-gradient(to bottom, #2c3e50, #34495e);
+  color: #d4af37;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+.datatable-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.datatable-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.datatable-table tr:hover {
+  background-color: rgba(212, 175, 55, 0.1);
+}
+
+.datatable-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.datatable-action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s;
+}
+
+.datatable-edit-btn {
+  background: linear-gradient(to right, #28a745, #218838);
+  color: white;
+}
+
+.datatable-delete-btn {
+  background: linear-gradient(to right, #dc3545, #c82333);
+  color: white;
+}
+
+.datatable-view-btn {
+  background: linear-gradient(to right, #1a2a6c, #2c3e50);
+  color: white;
+}
+
+.datatable-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #f8f9fa;
+  border-top: 1px solid #eee;
+}
+
+.datatable-page-info {
+  color: #666;
+}
+
+.datatable-page-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.datatable-page-btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.datatable-page-btn:hover {
+  background: #e9ecef;
+}
+
+.datatable-page-btn.active {
+  background: linear-gradient(to right, #1a2a6c, #2c3e50);
+  color: #d4af37;
+  border-color: #d4af37;
+}
+
+.datatable-empty {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}

@@ -1,0 +1,321 @@
+.menu-management-container {
+    padding: 32px;
+    animation: fadeIn 0.5s ease-out;
+    background: #fffdf9;
+    min-height: 100vh;
+}
+
+.menu-category-section {
+    margin-bottom: 56px;
+}
+
+.menu-category-section h2 {
+    color: #3a2a1a;
+    font-size: 1.8rem;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+.menu-category-section h2::after {
+    content: '';
+    flex-grow: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(201, 164, 92, 0.4) 0%, transparent 100%);
+}
+
+.menu-items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 32px;
+}
+
+.menu-item-card {
+    background: #ffffff;
+    border: 1px solid rgba(58, 42, 26, 0.06);
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    gap: 24px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 10px 30px rgba(58, 42, 26, 0.03);
+}
+
+.menu-item-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(58, 42, 26, 0.08);
+    border-color: rgba(201, 164, 92, 0.3);
+}
+
+.item-image-placeholder {
+    width: 110px;
+    height: 110px;
+    background: #fffcf8;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c9a45c;
+    border: 1px solid rgba(201, 164, 92, 0.1);
+    flex-shrink: 0;
+}
+
+.item-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-details h4 {
+    margin: 0;
+    color: #3a2a1a;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.item-price {
+    color: #c9a45c;
+    font-weight: 800;
+    font-size: 1.1rem;
+    font-family: 'Outfit', sans-serif;
+}
+
+.item-desc {
+    font-size: 0.9rem;
+    color: #8b7355;
+    line-height: 1.6;
+    margin: 12px 0 20px 0;
+}
+
+.item-actions {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid rgba(58, 42, 26, 0.04);
+}
+
+.toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #3a2a1a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.switch {
+    width: 44px;
+    height: 24px;
+}
+
+.slider {
+    background-color: #f1f0ee;
+    border-radius: 24px;
+}
+
+.slider:before {
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+}
+
+input:checked+.slider {
+    background-color: #c9a45c;
+}
+
+.edit-price-btn {
+    background: transparent;
+    border: 1px solid rgba(58, 42, 26, 0.15);
+    color: #3a2a1a;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+/* Custom Modal Styles (Shared) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(58, 42, 26, 0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.custom-modal {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 32px 100px rgba(58, 42, 26, 0.2);
+    border: 1px solid rgba(201, 164, 92, 0.2);
+    animation: modalSlide 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes modalSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.custom-modal h3 {
+    margin: 0 0 8px 0;
+    color: #3a2a1a;
+    font-size: 1.4rem;
+    font-family: 'Outfit', sans-serif;
+}
+
+.custom-modal p {
+    color: #8b7355;
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+}
+
+.price-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.currency-prefix {
+    position: absolute;
+    left: 16px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #c9a45c;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    border: 2px solid #f0efeb;
+    background: #fffcf8;
+    color: #3a2a1a;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.price-input {
+    padding-left: 36px;
+}
+
+.modal-input:focus {
+    border-color: #c9a45c;
+    box-shadow: 0 0 0 4px rgba(201, 164, 92, 0.1);
+}
+
+.modal-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.modal-btn-cancel {
+    flex: 1;
+    padding: 14px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.modal-btn-confirm {
+    flex: 2;
+    padding: 14px;
+    border-radius: 12px;
+    background: #3a2a1a;
+    color: #c9a45c;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Switch styling */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #f0efeb;
+    transition: .3s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .3s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #c9a45c;
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}
+
+.edit-price-btn {
+    background: transparent;
+    border: 1px solid rgba(58, 42, 26, 0.2);
+    color: #3a2a1a;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-price-btn:hover {
+    background: #fcf9f2;
+    border-color: #3a2a1a;
+}

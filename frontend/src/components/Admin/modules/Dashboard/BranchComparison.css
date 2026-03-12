@@ -1,0 +1,222 @@
+/* Luxury Branch Comparison Styling */
+.branch-comparison-container-luxury {
+    background: linear-gradient(135deg, #ffffff 0%, #fefcf7 100%);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 32px 0;
+    border: 1px solid rgba(133, 77, 14, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.comparison-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f8f1e6;
+}
+
+.header-main h2 {
+    font-size: 24px;
+    color: #3a2a1a;
+    margin: 0 0 8px 0;
+    font-weight: 800;
+}
+
+.header-main p {
+    color: #7a5c3a;
+    font-size: 14px;
+    margin: 0;
+}
+
+.network-summary .summary-item {
+    text-align: right;
+}
+
+.network-summary span {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #a88c6a;
+    margin-bottom: 4px;
+}
+
+.network-summary strong {
+    font-size: 28px;
+    color: #854d0e;
+    font-weight: 800;
+}
+
+.analytical-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 24px;
+}
+
+.branch-analytics-card {
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.branch-analytics-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(133, 77, 14, 0.1);
+    border-color: #e2e8f0;
+}
+
+.top-leader {
+    border: 2px solid #854d0e;
+    background: linear-gradient(to bottom right, #fffdf8, #ffffff);
+}
+
+.leader-badge {
+    position: absolute;
+    top: -12px;
+    right: 24px;
+    background: #854d0e;
+    color: white;
+    padding: 4px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.branch-index {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    color: #c9a45c;
+    margin-bottom: 4px;
+}
+
+.branch-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #334155;
+    margin: 0;
+}
+
+.revenue-box {
+    text-align: right;
+}
+
+.amount-label {
+    display: block;
+    font-size: 10px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.amount-value {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1e293b;
+}
+
+.card-metrics {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.metric-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.metric .label {
+    display: block;
+    font-size: 10px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.metric .value {
+    font-size: 15px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.gap-negative {
+    color: #991b1b !important;
+}
+
+.gap-stable {
+    color: #166534 !important;
+}
+
+.performance-viz {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.viz-track {
+    height: 8px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.viz-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #854d0e 0%, #c9a45c 100%);
+    border-radius: 10px;
+    position: relative;
+    transition: width 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.shimmer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.viz-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .branch-comparison-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}

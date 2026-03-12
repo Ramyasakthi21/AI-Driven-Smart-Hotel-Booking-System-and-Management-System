@@ -1,0 +1,101 @@
+.attendance-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.attendance-card {
+    background: var(--card-background);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-6);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--spacing-6);
+}
+
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-6);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: var(--spacing-4);
+}
+
+.attendance-status {
+    padding: var(--spacing-1) var(--spacing-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+}
+
+.status-in {
+    background: rgba(72, 187, 120, 0.1);
+    color: var(--status-success);
+}
+
+.status-out {
+    background: rgba(245, 101, 101, 0.1);
+    color: var(--status-error);
+}
+
+.attendance-info {
+    margin-bottom: var(--spacing-6);
+    padding: var(--spacing-4);
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: var(--radius-md);
+}
+
+.attendance-info p {
+    margin-bottom: var(--spacing-2);
+    color: var(--text-primary);
+}
+
+.attendance-controls {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-4);
+}
+
+.btn-clock {
+    padding: var(--spacing-3) var(--spacing-8);
+    border-radius: var(--radius-md);
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
+    transition: var(--transition-medium);
+    border: none;
+    font-size: var(--font-size-base);
+}
+
+.btn-clock-in {
+    background: var(--status-success);
+    color: white;
+}
+
+.btn-clock-in:hover {
+    background: #38a169;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(72, 187, 120, 0.3);
+}
+
+.btn-clock-out {
+    background: var(--status-error);
+    color: white;
+}
+
+.btn-clock-out:hover {
+    background: #e53e3e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(245, 101, 101, 0.3);
+}
+
+.btn-clock:disabled {
+    opacity: 0.6;
+    transform: none;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.attendance-history h3 {
+    margin-bottom: var(--spacing-4);
+}

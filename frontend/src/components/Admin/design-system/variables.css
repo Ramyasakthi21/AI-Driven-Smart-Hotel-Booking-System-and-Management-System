@@ -1,0 +1,91 @@
+/* RD Serenity Hotel - Luxury Design System Variables */
+
+:root {
+  /* === COLOR PALETTE === */
+  
+  /* Background Colors */
+  --page-background: #fcf9f2; /* Soft warm ivory */
+  --card-background: #fdf8ee; /* Cream - slightly lighter than page */
+  --header-background: #f8f4e6; /* Warm champagne */
+  --sidebar-background: #f9f3e4; /* Light beige */
+  
+  /* Accent Colors */
+  --gold-primary: #c9a45c; /* Rich gold accent */
+  --gold-secondary: #d4b474; /* Lighter gold */
+  --gold-accent: #b8860b; /* Deep gold */
+  
+  /* Text Colors */
+  --text-primary: #3a2a1a; /* Dark brown */
+  --text-secondary: #7a5c3a; /* Warm taupe */
+  --text-tertiary: #a88c6a; /* Light brown */
+  
+  /* Border & Shadow Colors */
+  --border-light: rgba(201, 164, 92, 0.2);
+  --border-medium: rgba(201, 164, 92, 0.3);
+  --shadow-light: rgba(201, 164, 92, 0.12);
+  --shadow-medium: rgba(201, 164, 92, 0.18);
+  --shadow-dark: rgba(201, 164, 92, 0.25);
+  
+  /* Status Colors */
+  --status-success: #48bb78;
+  --status-warning: #f6ad55;
+  --status-error: #f56565;
+  --status-info: #4299e1;
+  
+  /* === TYPOGRAPHY === */
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 32px;
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  
+  /* === SPACING === */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  
+  /* === ROUNDED CORNERS === */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+  
+  /* === SHADOWS === */
+  --shadow-xs: 0 1px 2px var(--shadow-light);
+  --shadow-sm: 0 2px 8px var(--shadow-light);
+  --shadow-md: 0 4px 16px var(--shadow-medium);
+  --shadow-lg: 0 8px 32px var(--shadow-medium);
+  --shadow-xl: 0 16px 48px var(--shadow-dark);
+  
+  /* === TRANSITIONS === */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s ease;
+  --transition-slow: 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  
+  /* === Z-INDEX LAYERS === */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}

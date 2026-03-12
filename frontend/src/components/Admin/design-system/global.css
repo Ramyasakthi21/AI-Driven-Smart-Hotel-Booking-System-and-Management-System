@@ -1,0 +1,338 @@
+/* RD Serenity Hotel - Global Luxury Styles */
+
+/* Import design system variables */
+@import './variables.css';
+
+/* Reset and base styles with luxury theme */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  background-color: #fcf9f2;
+  /* Warm ivory background */
+  color: #3a2a1a;
+  /* Dark brown text */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Global admin container */
+.admin-layout {
+  background: linear-gradient(135deg, #fcf9f2 0%, #f8f2e0 100%);
+  min-height: 100vh;
+}
+
+/* Ensure no white backgrounds anywhere in admin area */
+/* Ensure no white backgrounds anywhere in admin area - MODIFIED to be less destructive */
+/* .admin-layout *, */
+/* .main-content *, */
+/* .dashboard *, */
+/* .dashboard-content * { */
+/*   background-color: transparent !important; */
+/* } */
+
+/* Typography hierarchy */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #3a2a1a;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 32px;
+  background: linear-gradient(135deg, #3a2a1a 0%, #7a5c3a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+p {
+  color: #7a5c3a;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Luxury card base styles */
+.luxury-card {
+  background: linear-gradient(135deg, #fdf8ee 0%, #faf5eb 100%);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow:
+    0 8px 32px rgba(201, 164, 92, 0.18),
+    0 4px 16px rgba(201, 164, 92, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(201, 164, 92, 0.2);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(12px);
+}
+
+.luxury-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 12px 48px rgba(201, 164, 92, 0.25),
+    0 6px 24px rgba(201, 164, 92, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Luxury button styles */
+.luxury-button {
+  background: linear-gradient(135deg, #c9a45c 0%, #b8860b 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 4px 16px rgba(201, 164, 92, 0.3),
+    0 2px 8px rgba(201, 164, 92, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.luxury-button:hover {
+  background: linear-gradient(135deg, #b8860b 0%, #a67c00 100%);
+  transform: translateY(-1px);
+  box-shadow:
+    0 6px 24px rgba(201, 164, 92, 0.4),
+    0 4px 12px rgba(201, 164, 92, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.luxury-button-secondary {
+  background: linear-gradient(135deg, #fdf8ee 0%, #f8f2e0 100%);
+  color: #7a5c3a;
+  border: 1px solid rgba(201, 164, 92, 0.3);
+  border-radius: 8px;
+  /* Slightly more modern radius */
+  padding: 8px 16px;
+  /* More compact padding */
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 2px 8px rgba(201, 164, 92, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.luxury-button-secondary:hover {
+  background: linear-gradient(135deg, #f8f2e0 0%, #f9f3e4 100%);
+  transform: translateY(-1px);
+  box-shadow:
+    0 4px 16px rgba(201, 164, 92, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Form elements with luxury styling */
+.luxury-input {
+  background: linear-gradient(135deg, #fdf8ee 0%, #faf5eb 100%);
+  border: 1px solid rgba(201, 164, 92, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #3a2a1a;
+  transition: all 0.2s ease;
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.luxury-input:focus {
+  outline: none;
+  border-color: #c9a45c;
+  box-shadow:
+    0 0 0 3px rgba(201, 164, 92, 0.1),
+    inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.luxury-input::placeholder {
+  color: #a88c6a;
+}
+
+/* Status badges with luxury styling */
+.badge,
+.luxury-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 50px;
+  /* Pill shape */
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  width: fit-content;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.luxury-badge-success {
+  background: rgba(72, 187, 120, 0.1);
+  color: #2f855a;
+  border: 1px solid rgba(72, 187, 120, 0.2);
+}
+
+.luxury-badge-warning {
+  background: rgba(246, 173, 85, 0.1);
+  color: #c05621;
+  border: 1px solid rgba(246, 173, 85, 0.2);
+}
+
+.luxury-badge-error {
+  background: rgba(245, 101, 101, 0.1);
+  color: #c53030;
+  border: 1px solid rgba(245, 101, 101, 0.2);
+}
+
+.luxury-badge-info {
+  background: rgba(66, 153, 225, 0.1);
+  color: #2b6cb0;
+  border: 1px solid rgba(66, 153, 225, 0.2);
+}
+
+/* Utility classes for consistent spacing */
+.mt-1 {
+  margin-top: 4px;
+}
+
+.mt-2 {
+  margin-top: 8px;
+}
+
+.mt-3 {
+  margin-top: 12px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.mt-5 {
+  margin-top: 20px;
+}
+
+.mt-6 {
+  margin-top: 24px;
+}
+
+.mt-8 {
+  margin-top: 32px;
+}
+
+.mb-1 {
+  margin-bottom: 4px;
+}
+
+.mb-2 {
+  margin-bottom: 8px;
+}
+
+.mb-3 {
+  margin-bottom: 12px;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mb-5 {
+  margin-bottom: 20px;
+}
+
+.mb-6 {
+  margin-bottom: 24px;
+}
+
+.mb-8 {
+  margin-bottom: 32px;
+}
+
+.p-1 {
+  padding: 4px;
+}
+
+.p-2 {
+  padding: 8px;
+}
+
+.p-3 {
+  padding: 12px;
+}
+
+.p-4 {
+  padding: 16px;
+}
+
+.p-5 {
+  padding: 20px;
+}
+
+.p-6 {
+  padding: 24px;
+}
+
+.p-8 {
+  padding: 32px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .luxury-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .luxury-card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
